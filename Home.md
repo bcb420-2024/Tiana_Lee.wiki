@@ -1,16 +1,7 @@
 Welcome to the Tiana_Lee wiki!
 
-**hi**
-***hi***
-*****hi*****
-<br>hello<br>hi
+# Introduction
+- Tiana Lee 
+- email: tiana.lee@mail.utoronto.ca 
 
-*one
-*two
-
-# no
-# yes
-
-; term
-: definition
-
+# Journal Entries
