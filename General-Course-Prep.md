@@ -2,6 +2,9 @@
 * Introduction to Wiki principles and markup 
 * Create Student Wiki pages 
 * Learn about why copyright is important and how to place a license tag
+* Introduce components and best practice of lab- and course journals
+* Presenting sample wiki-text for Journal entries
+
 
 ## Tasks to complete 
 ### Task 1
@@ -11,9 +14,9 @@
 - [X] Work through the contents below.
 ### Task 2
 - [X] Add your name, major(s)/specialist program, year, research interests, and email address.
-- [ ] Add a copyright template to the bottom of your user page
-- [ ] Create a subpage to your User Page
-- [ ] create an “insights!” page on a subpage to your User Page
+- [ ] Add a copyright template
+- [ ] Create a subpage
+- [ ] Create “insights!” page on a subpage
 
 ## References 
 1. https://bcb420-2024.github.io/General_course_prep/wiki.html
