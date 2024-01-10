@@ -2,7 +2,7 @@
 * Introduction to Wiki principles and markup 
 * Create Student Wiki pages 
 * Learn about why copyright is important
-* Introduce components and best practices for keeping lab/course journals
+* Introduce best practices for keeping lab/course journals
 
 ## Tasks to complete 
 ### Task 1
