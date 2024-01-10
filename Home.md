@@ -9,4 +9,4 @@ Email: tiana.lee@mail.utoronto.ca
 1. [Course Set Up](https://github.com/bcb420-2024/Tiana_Lee/wiki/General-Course-Prep)
 
 ## Copyright
-{{CC-BY}}
+&copy; 
