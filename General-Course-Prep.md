@@ -12,7 +12,7 @@
 - [X] Work through the contents below.
 ### Task 2
 - [X] Add your name, major(s)/specialist program, year, research interests, and email address.
-- [ ] Add a copyright template
+- [X] Add a copyright template
 - [ ] Create a subpage
 - [ ] Create “insights!” page on a subpage
 
