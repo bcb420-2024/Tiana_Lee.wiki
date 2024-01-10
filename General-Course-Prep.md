@@ -10,7 +10,7 @@
 - [X] Create/edit the page, try out and experiment with the Wikitext syntax that this unit covers as you read about the different elements.
 - [X] Work through the contents below.
 ### Task 2
-- [X] Practice basic editing syntax by adding to your User Page: your name, major(s)/specialist program, year, and email address.
+- [X] Add your name, major(s)/specialist program, year, research interests, and email address.
 - [ ] Add a copyright template to the bottom of your user page
 - [ ] Create a subpage to your User Page
 - [ ] create an “insights!” page on a subpage to your User Page
