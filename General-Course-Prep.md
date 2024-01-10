@@ -1,10 +1,8 @@
 ## Objectives
 * Introduction to Wiki principles and markup 
 * Create Student Wiki pages 
-* Learn about why copyright is important and how to place a license tag
-* Introduce components and best practice of lab- and course journals
-* Presenting sample wiki-text for Journal entries
-
+* Learn about why copyright is important
+* Introduce components and best practices for keeping lab/course journals
 
 ## Tasks to complete 
 ### Task 1
