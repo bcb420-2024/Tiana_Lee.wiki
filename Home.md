@@ -7,8 +7,6 @@ Email: tiana.lee@mail.utoronto.ca
 
 ## Journal
 1.1 [General Course Prep](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.1-General-Course-Prep)
-<br>1.2 [Plagarism and Academic Integrity](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.2-Plagarism-and-Academic-Integrity)
-<br>1.3 [Data Backup](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.3-Data-Backup)
 
 ## Insights!
 [Insights!](https://github.com/bcb420-2024/Tiana_Lee/wiki/Insights!)
