@@ -11,23 +11,30 @@ __TOC__
 {{Vspace}}
 
 <!-- BEGIN template for one entry -->
-== Setting Up Git Hub ==
+== Course Set Up ==
 
 ;Objective
-: The goal of this activity was to set up our Student Repositories and Wiki pages for the course. 
+: The goal of this activity was to set up our Student Repositories and Wiki pages for the course and set up Docker. 
 <div class="time-estimate">
-Time estimated: 3 h; taken XXX h; date started: 2024-01-09; date completed: 2024-01-DD
+Time estimated: 3 days; taken 1 day; date started: 2024-01-09; date completed: 2024-01-11
 </div>
 
 ===Progress===
 
-;Activity 1
-: Notes ...
-;Activity 2
+;Setting up GitHub
+: Issue was sent to the bcb420-2024 git hub with student name and github username.
+: something
+;Setting up Docker
 : Notes ...
 === Conclusion and outlook===
+* GitHub was set up with the repository and wiki pages linked to the Student wiki page
+* Student Wiki page was updated with information and links to journal entries
+* Journal was started with the account set up journal started 
+* Docker was installed and set up 
+* New image and container from the bcb420 Dockerfile were added 
 
-Describe ...
+* Will start going through [https://doi.org/10.1093/bib/bbad375 paper 1] and [https://www.nature.com/articles/s41592-021-01254-9 paper 2]
+* Will start going through the general course prep and R refresher ([https://bcb420-2024.github.io/General_course_prep/ 1], [https://bcb420-2024.github.io/R_basics/ 2], [https://bcb420-2024.github.io/Bioinfo_Basics/ 3]
 {{Vspace}}
 <!-- END of template for one entry -->
 ----
