@@ -1,5 +1,5 @@
 <!-- HTML comments will not be rendered by the wiki. -->
-
+1.2 Plagiarism and Academic Integrity
 <div class="b1">
 Sample Journal
 </div>
