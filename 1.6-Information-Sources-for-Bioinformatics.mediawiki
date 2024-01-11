@@ -1,0 +1,41 @@
+<!-- HTML comments will not be rendered by the wiki. -->
+'''1.6 Information Sources for Bioinformatics'''
+<div class="b1">
+''Information Sources for Bioinformatics''
+</div>
+
+<!-- To position the table of contents at a particular position, include -->
+<!-- the __TOC__ "magic text" -->
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<!-- BEGIN template for one entry -->
+== <my Activity> ==
+
+;Objective
+: text ...
+<div class="time-estimate">
+Time estimated: XXX h; taken XXX h; time started: XXX; time ended: XXX; date started: 2024-MM-DD; date completed: 2024-MM-DD
+</div>
+
+===Progress===
+
+;Activity 1
+: Notes ...
+;Activity 2
+: Notes ...
+=== Conclusion and outlook===
+
+Describe ...
+{{Vspace}}
+<!-- END of template for one entry -->
+----
+<!-- Footnotes -->
+==Notes and References==
+<references />
+
+----
+
+{{CC-BY}}
+<!-- END -->
