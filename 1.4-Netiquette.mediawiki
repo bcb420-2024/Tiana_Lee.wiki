@@ -14,7 +14,7 @@ __TOC__
 == Communication ==
 
 ;Objective
-: text ...
+: The goal of this chapter was to ensure an understanding of how to present yourself online and the common etiquette of asking and answering questions online through forums, emails, etc.  
 <div class="time-estimate">
 Time estimated: 10 min; taken 10 min; date started: 2024-01-11; date completed: 2024-01-11
 </div>
