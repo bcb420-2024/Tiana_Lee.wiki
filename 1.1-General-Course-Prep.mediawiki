@@ -34,7 +34,7 @@ Time estimated: 3 days; taken 1 day; date started: 2024-01-09; date completed: 2
 * New image and container from the bcb420 Dockerfile were added 
 
 * Will start going through [https://doi.org/10.1093/bib/bbad375 paper 1] and [https://www.nature.com/articles/s41592-021-01254-9 paper 2]
-* Will start going through the general course prep and R refresher ([https://bcb420-2024.github.io/General_course_prep/ 1], [https://bcb420-2024.github.io/R_basics/ 2], [https://bcb420-2024.github.io/Bioinfo_Basics/ 3]
+* Will start going through the general course prep and R refresher ([https://bcb420-2024.github.io/General_course_prep/ 1], [https://bcb420-2024.github.io/R_basics/ 2], [https://bcb420-2024.github.io/Bioinfo_Basics/ 3])
 {{Vspace}}
 <!-- END of template for one entry -->
 ----
