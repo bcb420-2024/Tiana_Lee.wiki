@@ -6,7 +6,7 @@ Hi! I'm Tiana, a 4th year biochemistry specialist. I currently work in the Norri
 Email: tiana.lee@mail.utoronto.ca 
 
 ## Journal
-1. [General Course Prep](https://github.com/bcb420-2024/Tiana_Lee/wiki/1-General-Course-Prep)
+1.1 [General Course Prep](https://github.com/bcb420-2024/Tiana_Lee/wiki/1-General-Course-Prep)
 
 ## Copyright
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
