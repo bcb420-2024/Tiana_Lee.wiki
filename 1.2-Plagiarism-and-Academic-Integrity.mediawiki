@@ -1,7 +1,7 @@
 <!-- HTML comments will not be rendered by the wiki. -->
-1.2 Plagiarism and Academic Integrity
+'''1.2 Plagiarism and Academic Integrity'''
 <div class="b1">
-Sample Journal
+''Plagiarism and Academic Integrity''
 </div>
 
 <!-- To position the table of contents at a particular position, include -->
@@ -14,22 +14,22 @@ __TOC__
 {{Vspace}}
 
 <!-- BEGIN template for one entry -->
-== <my activity> ==
+== How To Cite References ==
 
 ;Objective
-: text ...
+: This chapter aims to understand what plagiarism is, why it is a problem, and how to cite references properly.
 
 <div class="time-estimate">
-Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
+Time estimated: 2 h; taken XXX h; time start: XXX ; time end: XXX; date started: 2024-01-10; date completed: 2024-MM-DD
 </div>
 
 ===Progress===
 
 ;Activity 1
-: Notes ...
+: Worked through the readings and added interesting notes in the [Insights!]() page
 
 ;Activity 2
-: Notes ...
+: Here are the examples 
 
 === Conclusion and outlook===
 
@@ -125,7 +125,7 @@ writeLines(mySIF, OUT)
 <!-- Footnotes -->
 ==Notes and References==
 <references />
-
+APA format
 ----
 
 {{CC-BY}}
