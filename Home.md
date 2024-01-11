@@ -9,5 +9,8 @@ Email: tiana.lee@mail.utoronto.ca
 1.1 [General Course Prep](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.1-General-Course-Prep)
 <br>1.2 [Plagarism and Academic Integrity](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.2-Plagarism-and-Academic-Integrity)
 
+## Insights!
+[Insights!](https://github.com/bcb420-2024/Tiana_Lee/wiki/Insights!)
+
 ## Copyright
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
