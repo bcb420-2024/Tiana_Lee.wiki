@@ -30,8 +30,11 @@ Time estimated: 3 days; taken 1 day; date started: 2024-01-09; date completed: 2
 ;Setting up Docker
 : Windows OS was used 
 : Docker was downloaded and installed 
-: image and container were added from the bcb420 Dockerfile using the code (where mypassword was filled in with my password)...
+: image and container were added from the bcb420 Dockerfile using the code...
 docker run -e PASSWORD=mypassword -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
+:
+: where mypassword was filled in with my password
+: ran http://localhost:8787/ and signed in to make sure it was running
 
 === Conclusion and outlook===
 * GitHub was set up with the repository and wiki pages linked to the Student wiki page
