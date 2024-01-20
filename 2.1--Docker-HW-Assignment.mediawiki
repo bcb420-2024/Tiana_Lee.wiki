@@ -31,6 +31,15 @@ RUN R -r 'install.packages(c("pheatmap"))'
 RUN R -e 'BiocManager::install("DESeq")'
 </source>
 
+: Ran the following code in terminal: 
+
+<source lang="R">
+docker build -t bcb420_hw2 . -f Dockerfile   #where -t is the tag name and -f is to specify the location of Dockerfile
+docker run -e PASSWORD=mypassword -v ${PWD}:/home/rstudio/projects -p 9090:8787 bcb420_hw2
+</source>
+
+: Clicked on the port number in Docker desktop
+
 ;Activity 2
 : Notes ...
 === Conclusion and outlook===
