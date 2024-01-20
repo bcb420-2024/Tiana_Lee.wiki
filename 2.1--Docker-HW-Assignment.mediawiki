@@ -53,7 +53,10 @@ docker run -e PASSWORD=mypassword -v ${PWD}:/home/rstudio/projects -p 9090:8787 
 
 === Conclusion and outlook===
 
-Describe ...
+* I was able to get use to all the commands again and refresh on my R coding
+* I would want to make my code more efficient but that can be something that is done over time 
+* Still a bit confused on how to git push from the terminal but I am currently working on that to figure it out as soon as possible 
+* I will continue to review for the quiz on Tuesday
 {{Vspace}}
 ----
 <!-- Footnotes -->
