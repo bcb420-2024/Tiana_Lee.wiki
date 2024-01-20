@@ -11,7 +11,7 @@ __TOC__
 {{Vspace}}
 
 <!-- BEGIN template for one entry -->
-== Creating my Own Docker Image ==
+== <Creating my Own Docker Image> ==
 
 ;Objective
 : The objective of this assignment was to make your own docker image, become familiar with RStudio, and understand how to push your files into GitHub
