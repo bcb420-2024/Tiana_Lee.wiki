@@ -1,0 +1,48 @@
+<!-- HTML comments will not be rendered by the wiki. -->
+'''2.1 Docker HW Assignment'''
+<div class="b1">
+''Docker Test''
+</div>
+
+<!-- To position the table of contents at a particular position, include -->
+<!-- the __TOC__ "magic text" -->
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<!-- BEGIN template for one entry -->
+== <my activity> ==
+
+;Objective
+: The objective of this assignment was to make your own docker image, become familiar with RStudio, and understand how to push your files into GitHub
+<div class="time-estimate">
+Time estimated: 5 h; taken 2 h; date started: 2024-01-19; date completed: 2024-01-19
+</div>
+
+===Progress===
+
+;Creating a docker image 
+: 1. In the terminal, navigate into directory BCB420 and create a Dockerfile 
+: 2. Add a text file with the following code:
+
+<source lang="R">
+FROM risserlin/bcb420-base-image:winter2024 
+RUN R -r 'install.packages(c("pheatmap"))' 
+RUN R -e 'BiocManager::install("DESeq")'
+</source>
+
+;Activity 2
+: Notes ...
+=== Conclusion and outlook===
+
+Describe ...
+{{Vspace}}
+----
+<!-- Footnotes -->
+==Notes and References==
+<references />
+
+----
+
+{{CC-BY}}
+<!-- END -->
