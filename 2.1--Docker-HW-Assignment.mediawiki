@@ -11,19 +11,19 @@ __TOC__
 {{Vspace}}
 
 <!-- BEGIN template for one entry -->
-== <my activity> ==
+== Creating my Own Docker Image ==
 
 ;Objective
 : The objective of this assignment was to make your own docker image, become familiar with RStudio, and understand how to push your files into GitHub
 <div class="time-estimate">
-Time estimated: 5 h; taken 2 h; date started: 2024-01-19; date completed: 2024-01-19
+Time estimated: 5 h; taken 3 h; date started: 2024-01-19; date completed: 2024-01-19
 </div>
 
 ===Progress===
 
 ;Creating a docker image 
-: 1. In the terminal, navigate into directory BCB420 and create a Dockerfile 
-: 2. Add a text file with the following code:
+: 1. In the terminal, navigated into directory BCB420 and created a Dockerfile 
+: 2. Added a text file named 'Dockerfile' with the following code:
 
 <source lang="R">
 FROM risserlin/bcb420-base-image:winter2024 
