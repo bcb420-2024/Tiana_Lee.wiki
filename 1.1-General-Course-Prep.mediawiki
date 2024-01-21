@@ -49,6 +49,8 @@ docker run -e PASSWORD=mypassword -v ${PWD}:/home/rstudio/projects -p 8787:8787 
 ** R Basics {{Checkbox 2 (simple)|uncheck}}
 ** Bioinfo Basics {{Checkbox 2 (simple)|uncheck}}
 
+{{Checkbox 2 (simple)|uncheck}}
+
 {{Vspace}}
 <!-- END of template for one entry -->
 ----
