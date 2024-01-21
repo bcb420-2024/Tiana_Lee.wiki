@@ -7,7 +7,10 @@ Email: tiana.lee@mail.utoronto.ca
 
 ## Journal
 1.1 [General Course Prep](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.1-General-Course-Prep)
+<br>
 1.2 [Plagiarism and Academic Integrity](https://github.com/bcb420-2024/Tiana_Lee/wiki/1.2-Plagiarism-and-Academic-Integrity)
+<br>
+2.1 [Docker HW Assignment](https://github.com/bcb420-2024/Tiana_Lee/wiki/2.1--Docker-HW-Assignment)
 
 ## Copyright
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
