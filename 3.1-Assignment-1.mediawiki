@@ -14,7 +14,7 @@ __TOC__
 == Choosing an Expression Data Set ==
 
 ;Objective
-: To find a dataset that meet the criteria in the instructions on [Quercus](https://q.utoronto.ca/courses/336715/assignments/1208995) and have it approved by the 06 Feb deadline
+: To find a dataset that meet the criteria in the instructions on (https://q.utoronto.ca/courses/336715/assignments/1208995 Quercus) and have it approved by the 06 Feb deadline
 <div class="time-estimate">
 Time estimated: 30 min; taken 1 h; date started: 2024-02-02; date completed: 2024-02-06
 </div>
@@ -22,9 +22,9 @@ Time estimated: 30 min; taken 1 h; date started: 2024-02-02; date completed: 202
 ===Progress===
 
 ;Choosing an Expression Data Set
-: GEO: [GSE247401](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247401)
+: GEO: (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247401 GSE247401)
 : Title of Experiment: Blood transcriptome profiling reveals distinct gene networks induced by mRNA vaccination against COVID-19
-: Paper Attached: [Systems biology analysis reveals distinct molecular signatures associated with immune responsiveness to the BNT162b COVID-19 vaccine](https://pubmed.ncbi.nlm.nih.gov/38160529/)
+: Paper Attached: (https://pubmed.ncbi.nlm.nih.gov/38160529/ Systems biology analysis reveals distinct molecular signatures associated with immune responsiveness to the BNT162b COVID-19 vaccine)
 
 === Conclusion and outlook===
 * Dataset was approved on 06 Feb 2024
