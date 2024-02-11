@@ -22,6 +22,7 @@ Time estimated: -- h; taken  h; date started: 2024-02-02; date completed: 2024-0
 ===Progress===
 
 ====Choosing an Expression Data Set====
+Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-06
 ;Choosing an Expression Data Set 
 : GEO: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247401 GSE247401]
 : Title of Experiment: Blood transcriptome profiling reveals distinct gene networks induced by mRNA vaccination against COVID-19
@@ -32,6 +33,10 @@ Time estimated: -- h; taken  h; date started: 2024-02-02; date completed: 2024-0
 : Will begin to download the data and work with it to complete the assignment 
 : Will read the paper and understand what the data is about
 
+====Clean data and map to HUGO symbols====
+Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
+;Cleaning Data
+: Data was downloaded from the paper 
 
 
 === Conclusion and outlook===
