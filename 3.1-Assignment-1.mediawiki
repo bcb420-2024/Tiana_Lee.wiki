@@ -34,7 +34,7 @@ Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-06
 : Will read the paper and understand what the data is about
 
 ;Summary of paper 
-: data is of mRNA vaccine vs 
+: data is of mRNA vaccine vs ChAdOx (adenoviral vector) vaccine
 
 ====Clean data and map to HUGO symbols====
 Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
