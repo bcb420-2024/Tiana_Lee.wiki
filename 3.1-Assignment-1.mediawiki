@@ -15,8 +15,7 @@ __TOC__
 
 ;Objective
 : To find a dataset that meet the criteria in the instructions on [https://q.utoronto.ca/courses/336715/assignments/1208995 Quercus] and understand how to manipulate and interpret the data 
-<div class="time-estimate">
-Time estimated: -- h; taken  h; date started: 2024-02-02; date completed: 2024-02-13
+
 </div>
 
 ===Progress===
