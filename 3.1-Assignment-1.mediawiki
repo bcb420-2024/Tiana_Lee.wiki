@@ -88,7 +88,7 @@ Time Taken: -- h; Time Estimated: 2 h; Dates: 2024-02-13 - 2024-02-13
 *How did you handle replicates?
 **I handled replicates by treating them as their own set. Then looking at them to interpret the biological significance of the dataset.
 *What is the final coverage of your dataset? 
-**The final coverage of the dataset is --- 
+**The final coverage of the dataset is 15170
 
 
 === Conclusion and outlook===
