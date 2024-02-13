@@ -34,12 +34,13 @@ Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-06
 : Will read the paper and understand what the data is about
 
 ;Summary of paper 
-: the data looks at up and down regulation of the COVID-19 vaccination samples of the blood transcriptome before and after 2nd and 3rd dose of vaccination. 
+: the data looks at up and down-regulation of the blood transcriptome of COVID-19 vaccination samples before and after 2nd and 3rd dose of vaccination. 
 
 ====Clean data and map to HUGO symbols====
 Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 ;Cleaning Data
 : Data was downloaded from the paper 
+: Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. I suspect that it is because the file might be in the wrong location so that it cant find the file that I am referencing. 
 
 
 === Conclusion and outlook===
