@@ -72,6 +72,7 @@ Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 <references />
 #Odak I, Riemann L, Sandrock I, Cossmann A, Ramos GM, Hammerschmidt SI, Ritter C, Friedrichsen M, Hassan A, Dopfer-Jablonka A, Stankov MV, Weskamm LM, Addo MM, Ravens I, Willenzon S, Schimrock A, Ristenpart J, Janssen A, Barros-Martins J, Hansen G, Falk C, Behrens GMN, Förster R. Systems biology analysis reveals distinct molecular signatures associated with immune responsiveness to the BNT162b COVID-19 vaccine. EBioMedicine. 2024 Jan;99:104947. doi: 10.1016/j.ebiom.2023.104947. Epub 2023 Dec 30. PMID: 38160529; PMCID: PMC10792461.
 #Davis S, Meltzer P (2007). “GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor.” Bioinformatics, 14, 1846–1847.
+#Erickson R, Huang C, Allen C, Ireland J, Roth G, Zou Z, Lu J, Lafont BAP, Garza NL, Brumbaugh B, Zhao M, Suzuki M, Olano L, Brzostowski J, Fischer ER, Twigg HL 3rd, Johnson RF, Sun PD. SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition. Nat Commun. 2023 Oct 11;14(1):6380. doi: 10.1038/s41467-023-42140-6. PMID: 37821447; PMCID: PMC10567911.
 ----
 
 {{CC-BY}}
