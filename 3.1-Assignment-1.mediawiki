@@ -69,16 +69,17 @@ Time Taken: 6 h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-13
 : genes do not need to be mapped to the HUGO gene database since it has already been mapped for us. This step can be skipped. 
 
 ====Applying Normalization====
+: To normalize we want to use 
 
 ====Interpreting and Documenting Data====
-*is the dataset of interest to you?
-*What are the control and test conditions of the dataset?
-*How many samples in each of the conditions of your dataset?
-*Were there expression values that were not unique for specific genes? How did you handle these?
-*Were there expression values that could not be mapped to current HUGO symbols?
-*Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
-*How did you handle replicates?
-*What is the final coverage of your dataset?
+*is the dataset of interest to you? [Significance of paper within CHOOSING A DATASET]
+*What are the control and test conditions of the dataset? []
+*How many samples in each of the conditions of your dataset? []
+*Were there expression values that were not unique for specific genes? How did you handle these? []
+*Were there expression values that could not be mapped to current HUGO symbols? []
+*Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed? []
+*How did you handle replicates? []
+*What is the final coverage of your dataset? []
 
 
 === Conclusion and outlook===
