@@ -57,7 +57,8 @@ Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 : Data was downloaded from the paper 
 : Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. 
 : Update: The file I was looking at would pop up with errors and only had one dataset file. I decided to switch and use a backup GEO id [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244322 GSE244322]
-: This new dataset is formatted a bit strange. I will need to see how to separate all of the data so that I can manipulate it. 
+: Problem: This new dataset is formatted a bit strange. I will need to see how to separate all of the data so that I can manipulate it. 
+: I have found an old assignment which looks at extracting the data in a different way. I will try using the code and manipulating it to see if it will work for my purposes. 
 
 
 
@@ -73,6 +74,7 @@ Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 #Odak I, Riemann L, Sandrock I, Cossmann A, Ramos GM, Hammerschmidt SI, Ritter C, Friedrichsen M, Hassan A, Dopfer-Jablonka A, Stankov MV, Weskamm LM, Addo MM, Ravens I, Willenzon S, Schimrock A, Ristenpart J, Janssen A, Barros-Martins J, Hansen G, Falk C, Behrens GMN, Förster R. Systems biology analysis reveals distinct molecular signatures associated with immune responsiveness to the BNT162b COVID-19 vaccine. EBioMedicine. 2024 Jan;99:104947. doi: 10.1016/j.ebiom.2023.104947. Epub 2023 Dec 30. PMID: 38160529; PMCID: PMC10792461.
 #Davis S, Meltzer P (2007). “GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor.” Bioinformatics, 14, 1846–1847.
 #Erickson R, Huang C, Allen C, Ireland J, Roth G, Zou Z, Lu J, Lafont BAP, Garza NL, Brumbaugh B, Zhao M, Suzuki M, Olano L, Brzostowski J, Fischer ER, Twigg HL 3rd, Johnson RF, Sun PD. SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition. Nat Commun. 2023 Oct 11;14(1):6380. doi: 10.1038/s41467-023-42140-6. PMID: 37821447; PMCID: PMC10567911.
+#https://bcb420-2020.github.io/student_JoelleJee/A1.html
 ----
 
 {{CC-BY}}
