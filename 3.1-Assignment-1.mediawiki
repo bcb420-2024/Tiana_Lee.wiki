@@ -39,9 +39,10 @@ Actual dataset used
 : Will read the paper and understand what the data is about
 
 ;Summary of paper 
-: the data looks at up and down-regulation of the blood transcriptome of COVID-19 vaccination samples before and after 2nd and 3rd dose of vaccination. (OF OLD PAPER)
-
-: the data looked at if there was upregulation in certain immune system genes of COVID infected cells vs non-infected cells. They seem to have looked at 2 different cell types and a few variants but all came to the same conclusion. (OF NEW PAPER)
+Paper 1 (OLD PAPER -> was not looked at)
+: the data looks at up and down-regulation of the blood transcriptome of COVID-19 vaccination samples before and after 2nd and 3rd dose of vaccination. 
+Paper 2 (NEW PAPER -> looked at for the rest of the assignment)
+: the data looked at if there was upregulation in certain immune system genes of COVID infected cells vs non-infected cells. They seem to have looked at 2 different cell types and a few variants but all came to the same conclusion.
 : to make the analysis easier I might have to lump the variants all together and just look at the difference between the infected and non-infected cell types. 
 
 ;Significance of why I chose the paper 
