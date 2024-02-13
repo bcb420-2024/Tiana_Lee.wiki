@@ -61,6 +61,9 @@ Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 : Update: I have found an old assignment which looks at extracting the data in a different way. I will try using the code and manipulating it to see if it will work for my purposes. 
 : Update 2: The code helped me realize that there are many different ways to use "read", since my file was in csv, I used the "read.csv" to allow it to format as a table.
 
+: I looked at the names of the columns and found that we want to exclude columns 2-5 since it seems like they are from the different cell set. Therefore, I got rid of them and am only moving forward with the one cell type. 
+: Additional annotations were collected
+
 
 
 === Conclusion and outlook===
