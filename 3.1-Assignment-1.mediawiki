@@ -80,11 +80,11 @@ Time Taken: -- h; Time Estimated: 2 h; Dates: 2024-02-13 - 2024-02-13
 *How many samples in each of the conditions of your dataset? 
 **There are 2 samples of each of the test conditions and 4 of the uninfected conditions. 
 *Were there expression values that were not unique for specific genes? How did you handle these? 
-**Yes, there were expression values that were not unique for a specific gene. We did this by [Reference Chunk 7: removing datasets that have weak or no expression and information of RNotebook]
+**Yes, there were expression values that were not unique for a specific gene. We did this by [Chunk 7: removing datasets that have weak or no expression and information of RNotebook]
 *Were there expression values that could not be mapped to current HUGO symbols?
 **No, there isn't any that we know about since the values were already mapped to HUGO symbols
 *Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed? 
-**Yes, there were outliers in the dataset. 
+**Yes, there were outliers in the dataset. They handled it in the paper 
 *How did you handle replicates?
 **I handled replicates by treating them as their own set. Then looking at them to interpret the biological significance of the dataset.
 *What is the final coverage of your dataset? 
@@ -104,6 +104,7 @@ Time Taken: -- h; Time Estimated: 2 h; Dates: 2024-02-13 - 2024-02-13
 #Davis S, Meltzer P (2007). “GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor.” Bioinformatics, 14, 1846–1847.
 #Erickson R, Huang C, Allen C, Ireland J, Roth G, Zou Z, Lu J, Lafont BAP, Garza NL, Brumbaugh B, Zhao M, Suzuki M, Olano L, Brzostowski J, Fischer ER, Twigg HL 3rd, Johnson RF, Sun PD. SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition. Nat Commun. 2023 Oct 11;14(1):6380. doi: 10.1038/s41467-023-42140-6. PMID: 37821447; PMCID: PMC10567911.
 #https://bcb420-2020.github.io/student_JoelleJee/A1.html
+#Landau WM, Liu P. Dispersion estimation and its effect on test performance in RNA-seq data analysis: a simulation-based comparison of methods. PLoS One. 2013 Dec 9;8(12):e81415. doi: 10.1371/journal.pone.0081415. PMID: 24349066; PMCID: PMC3857202.
 ----
 
 {{CC-BY}}
