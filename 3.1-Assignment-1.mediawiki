@@ -72,7 +72,7 @@ Time Taken: 6 h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-13
 : To normalize we want to use 
 
 ====Interpreting and Documenting Data====
-*is the dataset of interest to you? [Significance of paper within CHOOSING A DATASET]
+*is the dataset of interest to you? Significance of paper within [https://github.com/bcb420-2024/Tiana_Lee/wiki/3.1-Assignment-1#choosing-an-expression-data-set CHOOSING A DATASET]
 *What are the control and test conditions of the dataset? []
 *How many samples in each of the conditions of your dataset? []
 *Were there expression values that were not unique for specific genes? How did you handle these? []
