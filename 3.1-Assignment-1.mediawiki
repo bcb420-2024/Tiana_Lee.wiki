@@ -22,7 +22,7 @@ Time estimated: -- h; taken  h; date started: 2024-02-02; date completed: 2024-0
 ===Progress===
 
 ====Choosing an Expression Data Set====
-Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-12
+Time Taken: 2 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-12
 ;Choosing an Expression Data Set 
 : GEO: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247401 GSE247401]
 : Title of Experiment: Blood transcriptome profiling reveals distinct gene networks induced by mRNA vaccination against COVID-19
@@ -40,7 +40,12 @@ Actual dataset used
 
 ;Summary of paper 
 : the data looks at up and down-regulation of the blood transcriptome of COVID-19 vaccination samples before and after 2nd and 3rd dose of vaccination. (OF OLD PAPER)
-: the data looked (OF NEW PAPER)
+
+: the data looked at if there was upregulation in certain immune system genes of COVID infected cells vs non-infected cells. They seem to have looked at 2 different cell types and a few variants but all came to the same conclusion. (OF NEW PAPER)
+: to make the analysis easier I might have to lump the variants all together and just look at the difference between the infected and non-infected cell types. 
+
+;Significance of why I chose the paper 
+: I chose this paper since covid is still a very prevalent topic. The vast amount of data that was produced and analyzed in the short amount of time was remarkable as we could see what the advances in science were able to do. We also saw the improvement as well as the current limits of science which we continue to push. I thought that these datasets looked interesting since the old paper dealt with how vaccinations changed our transcriptome and that might allude to how effective the vaccine is since they are comparing the samples before and after vaccination. If they see upregulation or downregulation in factors and genes involving certain immune responses they can make predictions in how it works and how the vaccines might be improved. The second dataset peaked my interest since it was looking at factors 
 
 ====Clean data and map to HUGO symbols====
 Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
