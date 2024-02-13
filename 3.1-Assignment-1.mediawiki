@@ -45,14 +45,20 @@ Actual dataset used
 : to make the analysis easier I might have to lump the variants all together and just look at the difference between the infected and non-infected cell types. 
 
 ;Significance of why I chose the paper 
-: I chose this paper since covid is still a very prevalent topic. The vast amount of data that was produced and analyzed in the short amount of time was remarkable as we could see what the advances in science were able to do. We also saw the improvement as well as the current limits of science which we continue to push. I thought that these datasets looked interesting since the old paper dealt with how vaccinations changed our transcriptome and that might allude to how effective the vaccine is since they are comparing the samples before and after vaccination. If they see upregulation or downregulation in factors and genes involving certain immune responses they can make predictions in how it works and how the vaccines might be improved. The second dataset peaked my interest since it was looking at factors 
+: I chose this paper since covid is still a very prevalent topic. The vast amount of data that was produced and analyzed in the short amount of time was remarkable as we could see what the advances in science were able to do. We also saw the improvement as well as the current limits of science which we continue to push. I thought that these datasets looked interesting since the old paper dealt with how vaccinations changed our transcriptome and that might allude to how effective the vaccine is since they are comparing the samples before and after vaccination. If they see upregulation or downregulation in factors and genes involving certain immune responses they can make predictions in how it works and how the vaccines might be improved. The second dataset peaked my interest since it was looking for genes that signalled upregulation of immune responses in the cells that they looked at. In this study they looked at a few different cell types. After looking through preliminary data about the dataset and reading the paper. I think my best move forward is to focus on 1 cell type which will be the NHBE cell line.
+
+; Notes about the paper
+: I will be using the NHBE cell line and ignoring the other cell line used. 
+: I will be most likely combining the 2 different variant infections and just interpret the data as infected vs uninfected cells.  
 
 ====Clean data and map to HUGO symbols====
 Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 ;Cleaning Data
 : Data was downloaded from the paper 
-: Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. I suspect that it is because the file might be in the wrong location so that it cant find the file that I am referencing. 
+: Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. 
 : Update: The file I was looking at would pop up with errors and only had one dataset file. I decided to switch and use a backup GEO id [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244322 GSE244322]
+: This new dataset is formatted a bit strange. I will need to see how to separate all of the data so that I can manipulate it. 
+
 
 
 === Conclusion and outlook===
