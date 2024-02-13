@@ -52,7 +52,7 @@ Actual dataset used
 : I will be most likely combining the 2 different variant infections and just interpret the data as infected vs uninfected cells.  
 
 ====Clean data and map to HUGO symbols====
-Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
+Time Taken: 6 h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-13
 ;Cleaning Data
 : Data was downloaded from the paper 
 : Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. 
@@ -64,8 +64,20 @@ Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 : I looked at the names of the columns and found that we want to exclude columns 2-5 since it seems like they are from the different cell set. Therefore, I got rid of them and am only moving forward with the one cell type. 
 : Additional annotations were collected
 
+: I filtered all of the weakly expressing genes and columns that are missing information. 
+: genes do not need to be mapped to the HUGO gene database since it has already been mapped for us. This step can be skipped. 
 
+====Applying Normalization====
 
+====Interpreting and Documenting Data====
+*is the dataset of interest to you?
+*What are the control and test conditions of the dataset?
+*How many samples in each of the conditions of your dataset?
+*Were there expression values that were not unique for specific genes? How did you handle these?
+*Were there expression values that could not be mapped to current HUGO symbols?
+*Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
+*How did you handle replicates?
+*What is the final coverage of your dataset?
 
 
 === Conclusion and outlook===
