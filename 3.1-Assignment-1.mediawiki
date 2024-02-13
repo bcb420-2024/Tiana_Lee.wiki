@@ -65,7 +65,7 @@ Time Taken: 6 h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-13
 : I looked at the names of the columns and found that we want to exclude columns 2-5 since it seems like they are from the different cell set. Therefore, I got rid of them and am only moving forward with the one cell type. 
 : Additional annotations were collected
 
-: I filtered all of the weakly expressing genes and columns that are missing information. 
+: I filtered all of the weakly expressing genes and columns that are missing information as well as genes that were repeated.  
 : genes do not need to be mapped to the HUGO gene database since it has already been mapped for us. This step can be skipped. 
 
 ====Applying Normalization====
