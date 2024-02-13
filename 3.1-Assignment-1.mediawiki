@@ -73,18 +73,20 @@ Time Taken: -- h; Time Estimated: 2 h; Dates: 2024-02-13 - 2024-02-13
 : I will first try TMM and if it fails than I will try the RLE method. 
 
 ====Interpreting and Documenting Data====
-*is the dataset of interest to you? Significance of paper within [https://github.com/bcb420-2024/Tiana_Lee/wiki/3.1-Assignment-1#choosing-an-expression-data-set CHOOSING A DATASET]
+*is the dataset of interest to you? 
+**Significance of paper within [https://github.com/bcb420-2024/Tiana_Lee/wiki/3.1-Assignment-1#choosing-an-expression-data-set CHOOSING A DATASET]
 *What are the control and test conditions of the dataset?
 **The control is the uninfected (NHBEU#) vs the test conditions of (NHBEP# OR NHBED#)
 *How many samples in each of the conditions of your dataset? 
 **There are 2 samples of each of the test conditions and 4 of the uninfected conditions. 
 *Were there expression values that were not unique for specific genes? How did you handle these? 
 **Yes, there were expression values that were not unique for a specific gene. We did this by [Reference Chunk 7: removing datasets that have weak or no expression and information of RNotebook]
-*Were there expression values that could not be mapped to current HUGO symbols? []
+*Were there expression values that could not be mapped to current HUGO symbols?
+**No, there isn't any that we know about since the values were already mapped to HUGO symbols
 *Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed? 
 **Yes, there were outliers in the dataset. We removed 
 *How did you handle replicates?
-**I handled replicates by treating them as their own set. Then averaging them to interpret the biological significance
+**I handled replicates by treating them as their own set. Then looking at them to interpret the biological significance of the dataset.
 *What is the final coverage of your dataset? 
 **The final coverage of the dataset is --- 
 
