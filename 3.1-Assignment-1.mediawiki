@@ -22,11 +22,16 @@ Time estimated: -- h; taken  h; date started: 2024-02-02; date completed: 2024-0
 ===Progress===
 
 ====Choosing an Expression Data Set====
-Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-06
+Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-12
 ;Choosing an Expression Data Set 
 : GEO: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247401 GSE247401]
 : Title of Experiment: Blood transcriptome profiling reveals distinct gene networks induced by mRNA vaccination against COVID-19
 : Paper Attached: [https://pubmed.ncbi.nlm.nih.gov/38160529/ Systems biology analysis reveals distinct molecular signatures associated with immune responsiveness to the BNT162b COVID-19 vaccine]
+
+Actual dataset used 
+: GEO: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242722 GSE242722]
+: Title of Experiment: SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition
+: Paper Attached: [https://pubmed.ncbi.nlm.nih.gov/37821447/ SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition]
 
 ;Conclusions and future directions
 : Dataset was approved on 06 Feb 2024
@@ -34,13 +39,15 @@ Time Taken: 1 h; Time Estimated: 30 m; Dates: 2024-02-02 - 2024-02-06
 : Will read the paper and understand what the data is about
 
 ;Summary of paper 
-: the data looks at up and down-regulation of the blood transcriptome of COVID-19 vaccination samples before and after 2nd and 3rd dose of vaccination. 
+: the data looks at up and down-regulation of the blood transcriptome of COVID-19 vaccination samples before and after 2nd and 3rd dose of vaccination. (OF OLD PAPER)
+: the data looked (OF NEW PAPER)
 
 ====Clean data and map to HUGO symbols====
 Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 ;Cleaning Data
 : Data was downloaded from the paper 
 : Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. I suspect that it is because the file might be in the wrong location so that it cant find the file that I am referencing. 
+: Update: The file I was looking at would pop up with errors and only had one dataset file. I decided to switch and use a backup GEO id [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244322 GSE244322]
 
 
 === Conclusion and outlook===
