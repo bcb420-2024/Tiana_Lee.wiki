@@ -58,7 +58,8 @@ Time Taken: -- h; Time Estimated: 3 h; Dates: 2024-02-11 - 2024-02-
 : Problem: when reading the data I got an error that mentioned that there was an invalid description argument. I will need to fix this before moving on. 
 : Update: The file I was looking at would pop up with errors and only had one dataset file. I decided to switch and use a backup GEO id [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244322 GSE244322]
 : Problem: This new dataset is formatted a bit strange. I will need to see how to separate all of the data so that I can manipulate it. 
-: I have found an old assignment which looks at extracting the data in a different way. I will try using the code and manipulating it to see if it will work for my purposes. 
+: Update: I have found an old assignment which looks at extracting the data in a different way. I will try using the code and manipulating it to see if it will work for my purposes. 
+: Update 2: The code helped me realize that there are many different ways to use "read", since my file was in csv, I used the "read.csv" to allow it to format as a table.
 
 
 
