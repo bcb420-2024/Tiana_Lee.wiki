@@ -16,7 +16,7 @@ __TOC__
 ;Objective
 : The objective of this assignment is to learn about an annotation data set source and understand its functions and how to use it. 
 <div class="time-estimate">
-Time estimated: 1.5 h; taken XX h; date started: 2024-02-27; date completed: 2024-02-27
+Time estimated: 1.5 h; taken 1.5 h; date started: 2024-02-27; date completed: 2024-02-27
 </div>
 
 ===Progress===
@@ -37,11 +37,13 @@ Time estimated: 1.5 h; taken XX h; date started: 2024-02-27; date completed: 202
 : '''Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
 : This data can be found here [https://annovar.openbioinformatics.org/en/latest/user-guide/download/ ANNOVAR download site] or on their [https://github.com/WGLab/doc-ANNOVAR/edit/master/docs/user-guide/download.md GitHub]
 : '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
-: 
+: It is outputted as a .txt file or VCF file
+: A VCF file is the standard file format when looking at variation data and large scale projects. 
 : '''What identifiers are associated with these annotations?'''
-: 
+: It mainly uses dbSNP identifiers which are the NCBI SNP database IDs. 
 === Conclusion and outlook===
 * I found that there were many different annotation resources. It was definitely more difficult than I thought to pick one out. 
+* It seems like it has undergone many updates to make the program more user friendly and suit the needs of what scientists have been asking for in the discussion board. 
 
 {{Vspace}}
 ----
