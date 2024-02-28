@@ -22,7 +22,8 @@ Time estimated: 1.5 h; taken XX h; date started: 2024-02-27; date completed: 202
 ===Progress===
 
 ;Finding an Annotation Source 
-: Notes ...
+: [https://annovar.openbioinformatics.org/en/latest/ ANNOVAR]
+: Paper associated with the database: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938201/]
 ;Answering the HW Questions
 : What sort of data is it? What sort of information does it offer us?
 : When and where was it published? Was it published?
@@ -39,7 +40,7 @@ Time estimated: 1.5 h; taken XX h; date started: 2024-02-27; date completed: 202
 <!-- Footnotes -->
 ==Notes and References==
 <references />
-
+#Wang K, Li M, Hakonarson H. ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data. Nucleic Acids Res. 2010 Sep;38(16):e164. doi: 10.1093/nar/gkq603. Epub 2010 Jul 3. PMID: 20601685; PMCID: PMC2938201.
 ----
 
 {{CC-BY}}
