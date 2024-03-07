@@ -15,5 +15,7 @@ Email: tiana.lee@mail.utoronto.ca
 3.1 [Assignment 1](https://github.com/bcb420-2024/Tiana_Lee/wiki/3.1-Assignment-1)
 <br>
 4.1 [Annotation sources HW Assignment](https://github.com/bcb420-2024/Tiana_Lee/wiki/4.1-Annotation-Sources-HW-Assignment)
+<br>
+5.1 [G:Profiler HW Assignment](https://github.com/bcb420-2024/Tiana_Lee/wiki/5.1-G:Profiler-HW-Assignment)
 ## Copyright
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
