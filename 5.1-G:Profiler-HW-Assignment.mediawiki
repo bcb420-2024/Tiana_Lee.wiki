@@ -29,7 +29,7 @@ Time estimated: 3 h; taken 2 h; date started: 2024-03-07; date completed: 2024-0
 
 ;Results and Questions
 
-![Insert Image](https://github.com/bcb420-2024/Tiana_Lee/assets/155587013/059c569f-f3ad-48bc-918e-7109cfc857c7)
+!['Image'](https://github.com/bcb420-2024/Tiana_Lee/assets/155587013/059c569f-f3ad-48bc-918e-7109cfc857c7)
 <br>
 '''Figure 1''': G:Profiler graph returned after run.
 # '''What is the top term returned in each data source?'''
