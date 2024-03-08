@@ -45,7 +45,7 @@ Time estimated: 3 h; taken 2 h; date started: 2024-03-07; date completed: 2024-0
 ## REAC -> 218
 ## WP -> 27
 # '''Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
-- Yes that changed the result. Now, the top term is '''Antigen processing and presentation''' for GO:BP and '''Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell''' for REAC. The WP set did not change though. 
+## Yes that changed the result. Now, the top term is '''Antigen processing and presentation''' for GO:BP and '''Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell''' for REAC. The WP set did not change though. 
 # '''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 The 4 different subtypes are immunoreactive, proliferative, differentiated, and mesenchymal (1). I think this list represents the immunoreactive one since most of the top hits look at immunological responses or the immune system itself. 
 
