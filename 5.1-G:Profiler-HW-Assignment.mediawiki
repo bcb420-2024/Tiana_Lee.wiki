@@ -58,7 +58,7 @@ The 4 different subtypes are immunoreactive, proliferative, differentiated, and 
 <!-- Footnotes -->
 ==Notes and References==
 <references />
-# https://www.frontiersin.org/articles/10.3389/fcell.2020.00647/full
+# Hu Y, Taylor-Harding B, Raz Y, Haro M, Recouvreux MS, Taylan E, Lester J, Millstein J, Walts AE, Karlan BY, Orsulic S. Are Epithelial Ovarian Cancers of the Mesenchymal Subtype Actually Intraperitoneal Metastases to the Ovary? Front Cell Dev Biol. 2020 Jul 17;8:647. doi: 10.3389/fcell.2020.00647. PMID: 32766252; PMCID: PMC7380132.
 ----
 
 {{CC-BY}}
