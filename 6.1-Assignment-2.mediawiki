@@ -11,7 +11,7 @@ __TOC__
 {{Vspace}}
 
 <!-- BEGIN template for one entry -->
-== <my activity> ==
+== <Differential Gene expression and Preliminary ORA> ==
 
 ;Objective
 : text ...
