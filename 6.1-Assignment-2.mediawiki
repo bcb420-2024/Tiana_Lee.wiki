@@ -14,16 +14,18 @@ __TOC__
 == <Differential Gene expression and Preliminary ORA> ==
 
 ;Objective
-: text ...
+: The objective of this assignment is to perform differential expression analysis and over-representation analysis on the dataset found in Assignment 1 and interpret the results. 
 <div class="time-estimate">
 Time estimated: 10 h; taken XXX h; date started: 2024-03-10; date completed: 2024-03-12
 </div>
 
 ===Progress===
 
-;Activity 1
+;Summary of Dataset and Background Information
 : Notes ...
-;Activity 2
+;Differential Gene Expression
+: Notes ...
+;Thresholded over-representation analysis
 : Notes ...
 === Conclusion and outlook===
 
