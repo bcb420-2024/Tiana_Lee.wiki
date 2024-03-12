@@ -35,13 +35,15 @@ Time estimated: 10 h; taken XXX h; date started: 2024-03-10; date completed: 202
 <code> 
 readr::write_rds(normalized_counts, compress = "none", '~/projects/normalized_counts.rds') # added to assignment 1
 </code>
-: 
+: The interpretation for the volcano plot seems a bit funny. I am not sure where the other values went or if me doing the cut off of the other cell line messed something up to only give me a few values. 
 
 ====Thresholded over-representation analysis====
-: Notes ...
-=== Conclusion and outlook===
+: I was able to find that GProfiler has a R extension so I will be using that instead of the browser version used in the previous HW set. 
+: We see that everything is all the same...not sure if that is because the normalization went wrong or if that is all there is. I will have to revisit earlier code.
 
-Describe ...
+=== Conclusion and outlook===
+: I would definitely need to read up a lot more on these techniques and trouble shoot what happened between the normalization dataset and the original. I might want to try just with all of the data, not including the ones that are of one particular cell line. 
+
 {{Vspace}}
 ----
 <!-- Footnotes -->
