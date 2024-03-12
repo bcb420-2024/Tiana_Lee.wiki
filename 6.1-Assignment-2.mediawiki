@@ -26,8 +26,10 @@ Time estimated: 10 h; taken XXX h; date started: 2024-03-10; date completed: 202
 : GEO Set Used: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242722 GSE242722]
 : Paper Attached: [https://pubmed.ncbi.nlm.nih.gov/37821447/ SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition]
 : Summary: This paper looks at the mechanism behind non-classical fibrin clotting in severe COVID cases resulting in lung injury. This was of interest since it they looked at 4 different types of samples. In the beginning they did a protein analysis with 2 of the different sample types then they did differential gene expression analysis with the other 2 sample types. Ultimately, they found increased amounts of thrombin and fibrinogen were cleaved even with low levels of the enzyme that normally cleaves these molecules. Therefore, inhibiting these enzymes would help with preventing clotting. 
-;Background
-: Notes ...
+; Notes about the paper
+: I will be using the NHBE cell line and ignoring the other cell line used. 
+: I will be most likely combining the 2 different variant infections and just interpret the data as infected vs uninfected cells. 
+
 ====Differential Gene Expression====
 : Notes ...
 ====Thresholded over-representation analysis====
@@ -40,7 +42,7 @@ Describe ...
 <!-- Footnotes -->
 ==Notes and References==
 <references />
-
+# Erickson R, Huang C, Allen C, Ireland J, Roth G, Zou Z, Lu J, Lafont BAP, Garza NL, Brumbaugh B, Zhao M, Suzuki M, Olano L, Brzostowski J, Fischer ER, Twigg HL 3rd, Johnson RF, Sun PD. SARS-CoV-2 infection of human lung epithelial cells induces TMPRSS-mediated acute fibrin deposition. Nat Commun. 2023 Oct 11;14(1):6380. doi: 10.1038/s41467-023-42140-6. PMID: 37821447; PMCID: PMC10567911.
 ----
 
 {{CC-BY}}
