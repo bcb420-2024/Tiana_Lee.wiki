@@ -1,0 +1,45 @@
+<!-- HTML comments will not be rendered by the wiki. -->
+'''7.1 GSEA HW Assignment'''
+<div class="b1">
+''GSEA HW Assignment''
+</div>
+
+<!-- To position the table of contents at a particular position, include -->
+<!-- the __TOC__ "magic text" -->
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<!-- BEGIN template for one entry -->
+== <GSEA Analysis> ==
+
+;Objective
+: The objective of this assignment is to understand what GSEA is and how to use it to do the preranked analysis. 
+<div class="time-estimate">
+Time estimated: 5 h; taken XXX h; date started: 2024-03-13; date completed: 2024-03-19
+</div>
+
+===Progress===
+
+;Activity 1
+: Explain the reasons for using each of the above parameters.
+: What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+        What is its pvalue, ES, NES and FDR associated with it.
+        How many genes in its leading edge?
+        What is the top gene associated with this geneset.
+
+;Activity 2
+: Notes ...
+=== Conclusion and outlook===
+
+Describe ...
+{{Vspace}}
+----
+<!-- Footnotes -->
+==Notes and References==
+<references />
+
+----
+
+{{CC-BY}}
+<!-- END -->
