@@ -19,5 +19,7 @@ Email: tiana.lee@mail.utoronto.ca
 5.1 [G:Profiler HW Assignment](https://github.com/bcb420-2024/Tiana_Lee/wiki/5.1-G:Profiler-HW-Assignment)
 <br>
 6.1 [Assignment 2](https://github.com/bcb420-2024/Tiana_Lee/wiki/6.1-Assignment-2)
+<br>
+7.1 [GSEA HW Assignment](https://github.com/bcb420-2024/Tiana_Lee/wiki/7.1-GSEA-HW-Assignment)
 ## Copyright
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
