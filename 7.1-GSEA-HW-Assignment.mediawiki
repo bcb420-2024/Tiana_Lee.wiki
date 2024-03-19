@@ -23,7 +23,7 @@ Time estimated: 5 h; taken 3 h; date started: 2024-03-13; date completed: 2024-0
 
 ;GSEA Program
 : The parameters that were used are shown below 
-
+[[https://github.com/bcb420-2024/Tiana_Lee/assets/155587013/ec604716-b153-4899-8939-5f829a952c39]]
 : Explain the reasons for using each of the above parameters.
 
 
