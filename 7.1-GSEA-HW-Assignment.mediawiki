@@ -34,18 +34,20 @@ Time estimated: 5 h; taken 2 h; date started: 2024-03-13; date completed: 2024-0
 : What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
 : The top mark for the mesenchymal subtype was HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION.
+[[https://github.com/bcb420-2024/Tiana_Lee/blob/main/mesenchymal_top_mark.png]]
 : What is its pvalue, ES, NES and FDR associated with it was
-
+[[https://github.com/bcb420-2024/Tiana_Lee/blob/main/mesenchymal_summary_values.png]]
 : How many genes in its leading edge?  82 
 : What is the top gene associated with this geneset. FBN1 was the top gene. 
-
+[[https://github.com/bcb420-2024/Tiana_Lee/blob/main/mesenchymal_top_gene.png]]
 : These are the results for the 2nd top mark, the top mark would not open for some reason. But, this mark was still related to interferon response. 
 : The top mark for the immunoreactive subtype was HALLMARK_INTERFERON_GAMMA_RESPONSE
+[[https://github.com/bcb420-2024/Tiana_Lee/blob/main/immuno_top_mark.png]]
 : What is its pvalue, ES, NES and FDR associated with it was
-
+[[https://github.com/bcb420-2024/Tiana_Lee/blob/main/immuno_summary_values.png]]
 : How many genes in its leading edge? 85
 : What is the top gene associated with this geneset. LATS2 was the top gene.
-
+[[https://github.com/bcb420-2024/Tiana_Lee/blob/main/immuno_top_gene.png]]
 === Conclusion and outlook===
 * This seems like a pretty straightforward assignment. 
 * I would definitely need to continue reading up on what each of the parameters are and how they can effect certain results and when to give what cutoff. 
