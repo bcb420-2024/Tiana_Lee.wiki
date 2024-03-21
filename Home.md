@@ -22,7 +22,7 @@ Email: tiana.lee@mail.utoronto.ca
 <br>
 7.1 [GSEA HW Assignment](https://github.com/bcb420-2024/Tiana_Lee/wiki/7.1-GSEA-HW-Assignment)
 <br>
-6.1 [Assignment 3](https://github.com/bcb420-2024/Tiana_Lee/wiki/8.1-Assignment-3)
+8.1 [Assignment 3](https://github.com/bcb420-2024/Tiana_Lee/wiki/8.1-Assignment-3)
 
 ## Copyright
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
