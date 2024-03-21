@@ -1,0 +1,43 @@
+<!-- HTML comments will not be rendered by the wiki. -->
+'''8.1 Assignment 3'''
+<div class="b1">
+''Data set Pathway and Network Analysis''
+</div>
+
+<!-- To position the table of contents at a particular position, include -->
+<!-- the __TOC__ "magic text" -->
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<!-- BEGIN template for one entry -->
+== <Data set Pathway and Network Analysis> ==
+
+;Objective
+: text ...
+<div class="time-estimate">
+Time estimated: 10 h; taken XXX h; date started: 2024-03-21; date completed: 2024-04-02
+</div>
+
+===Progress===
+
+; Non-thresholded Gene set Enrichment Analysis
+: Notes ...
+; Visualize your Gene set Enrichment Analysis in Cytoscape
+: Notes ...
+; Interpretation and detailed view of results
+: notes ... 
+
+=== Conclusion and outlook===
+
+Describe ...
+{{Vspace}}
+----
+<!-- Footnotes -->
+==Notes and References==
+<references />
+
+----
+
+{{CC-BY}}
+<!-- END -->
