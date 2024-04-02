@@ -17,15 +17,15 @@ __TOC__
 : The objective of this assignment is to understand how to do a non-thresholded enrichment analysis, how to visualize it, and how to interpret it. This assignment will also demonstrate how the techniques used to do enrichment in the previous assignment differ. 
 
 <div class="time-estimate">
-Time estimated: 10 h; taken XXX h; date started: 2024-03-21; date completed: 2024-04-02
+Time estimated: 10 h; taken 20 h; date started: 2024-03-21; date completed: 2024-04-02
 </div>
 
 ===Progress===
 
 ; Non-thresholded Gene set Enrichment Analysis
-: Notes ...
+: There is not much to comment about this section.
 ; Visualize your Gene set Enrichment Analysis in Cytoscape
-: Notes ...
+: The cytoscape keeps crashing, I will keep trying to get the map to look nice but it seems that there is too much for the computer to handle right now. 
 ; Interpretation and detailed view of results
 : notes ... 
 
