@@ -24,6 +24,7 @@ Time estimated: 10 h; taken 20 h; date started: 2024-03-21; date completed: 2024
 
 ; Non-thresholded Gene set Enrichment Analysis
 : There is not much to comment about this section.
+: I am wondering if it would be worth it to see what it looks like with the whole dataset instead of just the one set of data. Not sure how it would work though since it is 2 different tissue types with 2 different subgroups.
 ; Visualize your Gene set Enrichment Analysis in Cytoscape
 : The cytoscape keeps crashing, I will keep trying to get the map to look nice but it seems that there is too much for the computer to handle right now. 
 : 
