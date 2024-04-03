@@ -37,7 +37,7 @@ Describe ...
 <!-- Footnotes -->
 ==Notes and References==
 <references />
-
+These are all in the HTML file for assignment 3
 ----
 
 {{CC-BY}}
